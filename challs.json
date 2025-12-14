@@ -1,0 +1,637 @@
+{
+    "data": {
+        "AI": [
+            {
+                "category": "AI",
+                "description": "My friend can never remember movie names, absolutely hopeless. This time he only recalls six cast members, nothing else. He's always been dense, but we've been a tight for years, so I guess I'm stuck helping him again. Can you figure out the movie he's trying to remember?\r\n<p style=\"color: #ffcc00;\"> Author: randoduck</p>\r\n",
+                "files": [
+                    "/files/966f650f86741992974948ea85fa52cd/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjd9.aT7a4g.B_uekmyDDTnz6Qaxc7u91QqiZnI"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 5,
+                "name": "Antakshari",
+                "points": 50,
+                "solves": 102
+            },
+            {
+                "category": "AI",
+                "description": "In the ancient Archives of Melodia, there exists a legend of the Songweavers - mystics who could weave prophecies into pure sound, hiding truths within melodies that only the worthy could unravel.\r\n<br><br>\r\nThe last known Songweaver, Master Kaelen, vanished centuries ago during the War of Silence. Before disappearing, he left behind a single artifact: a crystalline sphere that hums with an otherworldly resonance.\r\n<br><br>\r\nScholars have tried for generations to unlock its meaning. Every attempt has failed. The sphere's song sounds like chaos - discordant, broken, meaningless.\r\n<br><br>\r\nBut recently, excavators unearthed Kaelen's hidden workshop beneath the Archives. Inside, they found his personal collection: practice melodies he composed, fragments of his experimental harmonies, and a weathered tome containing his theories on sonic encryption.\r\n<br><br>\r\nThe Archives' lore-keepers now believe the sphere doesn't contain a broken song - it contains a hidden one. Kaelen wove his final prophecy into frequencies that speak only to those who reconstruct his lost art.\r\n<br>\r\nFile Link: <a href=\"https://drive.proton.me/urls/ZVGX920SDM#BeSFnw8UWmhj\" \r\n\t\t\t\t\t\t\ttarget=\"_blank\" style=\"color:#00ffea;\">hidden_workshop.zip</a> <br>\r\n\t\t\t\t\t\t\tRemember to download the `.wav` file from the attachments too.\r\n<p style=\"color: #ffcc00;\">Author: enigmatronix13</p>\r\n",
+                "files": [
+                    "/files/9db68f537ad65d002da74e32a7a8748c/the_prophetic_echo.wav?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjExfQ.aT7a4g.xLks9cyzDllx8FImQXkuTiNFX00"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 10,
+                "name": "The Last Song",
+                "points": 380,
+                "solves": 14
+            },
+            {
+                "category": "AI",
+                "description": "Look at my digital gurdian. I built it using my custom made neural network written in C. Bad move? eh well. <br>\nConnection:<span style=\"color:#00ffea;\"> ncat --ssl floating.chals.nitectf25.live 1337</span><br>\n<p style=\"color: #ffcc00;\"> Author: tryhard</p>\n",
+                "files": [
+                    "/files/f808c5a993e14c82c044fa757b2ca590/src.c?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjl9.aT7a4g.oUfA_EQU8pdVYiucmDtn6EDrVhU"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 7,
+                "name": "floating-point guardian",
+                "points": 50,
+                "solves": 270
+            },
+            {
+                "category": "AI",
+                "description": "You are given access to a trained neural network through a forward-pass oracle. The model was trained using the loss function shown in the provided image, but all scalar parameters are hidden. Your task is to **recover the exact numerical values of the loss parameters** used during training.\r\n\r\nYou may interact with the model only via the hosted instance. Run it and follow the on-screen instructions to query the model as many times as needed.\r\n\r\nThe flag must be submitted in the following exact format, with values in the correct order and precision preserved (delta and tau to two decimal places, the rest to one decimal place):\r\n`nite{alpha_beta_gamma_delta_tau}`\r\n\r\nExample:\r\n`nite{7.0_0.9_0.1_0.01_0.01}`\r\n\r\nOnly the correct parameters will be accepted.\r\n\r\nSee the provided image to understand the form of the loss function.\r\n\r\nConnection: <span style=\"color:#00ffea;\">ncat --ssl loss.chalz.nitectf25.live 1337</span>\r\n\r\n<p style=\"color: #ffcc00;\">Author: tryhard</p>\r\n",
+                "files": [
+                    "/files/aa59351e53c8d74072711bc7cbedc44b/isthisloss_handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjEwfQ.aT7a4g.nXeYagEPLBcB79-aGeojjRxSvhM"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 8,
+                "name": "is this loss",
+                "points": 465,
+                "solves": 5
+            },
+            {
+                "category": "AI",
+                "description": "Maybe affordable medical care is the real punkrock but my intern worked for lex.\n<p style=\"color: #ffcc00;\"> Authors: iateurcake | prathamshah0834</p>\n",
+                "files": [
+                    "/files/3aae10b68fd887d7fa1cfe6272a80d94/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjh9.aT7a4g.DZHy8AFXy5INpv7IQx9DqoIgv8c"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 6,
+                "name": "Dill Intentions",
+                "points": 253,
+                "solves": 25
+            },
+            {
+                "category": "AI",
+                "description": "If you can't find the answer where you're standing... stand somewhere that lets the answer find you. <br>\r\nDrive Link: <a href=\"https://drive.proton.me/urls/XRM5M6ASG8#c3fJlypyQB9O\" target=\"_blank\" style=\"color:#00ffea;\">lastnleast.zip</a><br>\r\n<p style=\"color: #ffcc00;\"> Author: ChinnappaSwami</p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 9,
+                "name": "lastnleast",
+                "points": 480,
+                "solves": 4
+            }
+        ],
+        "Cryptography": [
+            {
+                "category": "Cryptography",
+                "description": "just learnt how to encrypt my messages using a symmetric cipher. I hope no one can read it now.\n<p style=\"color: #ffcc00;\"> Authors: teayah | applemangoorange </p>\n",
+                "files": [
+                    "/files/0e6f389803ab37dbe923de2542f094f7/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjIwfQ.aT7a4g.LoftiD9UKRqvPrsQ50iXaZKuBGA"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 19,
+                "name": "symmetric starter",
+                "points": 50,
+                "solves": 139
+            },
+            {
+                "category": "Cryptography",
+                "description": "I think the casino is broken. I bought a ticket, the system said I won, and then my bank account instantly hit zero.<br>\nConnection:<span style=\"color:#00ffea;\"> ncat --ssl vegas.chals.nitectf25.live 1337</span><br>\n<br> <p style=\"color: #ffcc00;\"> Author: goosbo</p>\n",
+                "files": [
+                    "/files/4b1909270b0abdd42209656e7c167628/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjE2fQ.aT7a4g.FtbbURxR16aUToAr_Xpp3pggWEQ"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 15,
+                "name": "Hash Vegas",
+                "points": 50,
+                "solves": 99
+            },
+            {
+                "category": "Cryptography",
+                "description": "rabin weak. I make it stronk. oh no. it broke. <br>\nConnection:<span style=\"color:#00ffea;\"> ncat --ssl stronk.chals.nitectf25.live 1337</span><br>\n<p style=\"color: #ffcc00;\"> Author: ic3d_lemon</p>\n",
+                "files": [
+                    "/files/93edbbdb47629cd3557621e029c794bf/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjE5fQ.aT7a4g.z5e7aG9d9oaCPo2DCHcqqtXLd9Q"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 18,
+                "name": "stronk rabin",
+                "points": 50,
+                "solves": 183
+            },
+            {
+                "category": "Cryptography",
+                "description": "They found out and they tried to ban me but I'm not giving up that fast.\n<br> <p style=\"color: #ffcc00;\"> Author: applemangoorange</p>\n",
+                "files": [
+                    "/files/d6a971baae9d07757bbc6aa1537ee9e9/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjE3fQ.aT7a4g.sznHa3HhMM4uUUHO8HT7y0xxsKY"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 16,
+                "name": "Huuge FAN",
+                "points": 71,
+                "solves": 52
+            },
+            {
+                "category": "Cryptography",
+                "description": "I was just doing my homework in the library, but there was this huge server with noisy FANs distracting me. To show them who's boss I recorded the FAN noises and I'm almost there, just need to get the signing key. <br>\r\nConnection:<span style=\"color:#00ffea;\"> ncat --ssl smol.chalz.nitectf25.live 1337</span><br>\r\n<p style=\"color: #ffcc00;\"> Author: BlueKnight2345</p>\r\n",
+                "files": [
+                    "/files/25bcaaacf941a4d9558e023f3b4de0d2/server.py?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjE4fQ.aT7a4g.6nDMmh3-ZAArnpz8NxIXhCKI1QY"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 17,
+                "name": "smol fan",
+                "points": 50,
+                "solves": 86
+            }
+        ],
+        "Forensics": [
+            {
+                "category": "Forensics",
+                "description": "Mizi wants to create a love letter for her girlfriend's birthday. Since she doesn't know how to program, she used AI to vibecode it using a popular protocol. Unfortunately she failed to secure it properly and an attacker gained access to the system through it.<br>\r\nYour first task is to find out the following:<br>\r\n<ul>\r\n<li>The CVE used to exploit her system.</li>\r\n<li>The full ID of the malicious commit</li>\r\n<li>The name of the malicious file introduced in the commit.</li>\r\n</ul><br>\r\nFlag format: <code>nite{CVE-XXXX-YYYY_&lt;commit_id&gt;_&lt;malicious_file&gt;}</code><br>\r\nDrive Link: <a href=\"https://drive.google.com/file/d/18CDQsDXyU-43Vwzjjk4P5RVWHLIhJ2rY/view?usp=sharing\" target=\"_blank\" style=\"color:#00ffea;\">challenge.7z</a>\r\nPassword to the archive: <code>5804e0b9d4b522e17d39453b662d80eda606</code>\r\nPassword to the VM: <code>12345678</code>\r\n<p style=\"color: #ffcc00;\"> Authors: lvert | shady</p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 21,
+                "name": "Incident Response 1 My Clematis",
+                "points": 264,
+                "solves": 24
+            },
+            {
+                "category": "Forensics",
+                "description": "I downloaded a long \"binaural\" beats audio to help me sleep but it's been of no use.\n<p style=\"color: #ffcc00;\"> Author: teayah </p>\n",
+                "files": [
+                    "/files/178321b90effc69a224a0442293fe8b5/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjIyfQ.aT7a4w.aHg_c8D3ykcLfT3C2KaUgTJ3iH0"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 28,
+                "name": "quite OKNOTOK",
+                "points": 500,
+                "solves": 1
+            },
+            {
+                "category": "Forensics",
+                "description": "A detective at Moscow PD, Department 19, receives a message asking him to check the forensic analysis portal for a DNA report. \r\nAttached to the message is a file containing a link to the portal. He opens the attachment, but initially, nothing seems to happen, so he overlooks it. \r\nLater, he realizes that a crucial file from an ongoing case has gone missing. <br>  He has provided the forensic artifacts from his computer to you, \r\nhis colleague at the cyber forensics department, to figure out what went wrong. \r\nFind:\r\n<ul>\r\n<li>The filename of the attachment</li>\r\n<li>The ip from where the malware was executed</li>\r\n<li>The CVE the attacker exploited.</li>\r\n</ul>\r\nFlag format: <code>nite{file_name.ext_XXX.XXX.XXX.XXX_CVE-XXXX-XXXXX}</code>\r\n<br>\r\nChallenge Link: <a href=\"https://drive.proton.me/urls/WTX8DDNBWG#gtNS5LAjkzfN\" target=\"_blank\" style=\"color:#00ffea;\">ophelia.zip</a>\r\n<p style=\"color: #ffcc00;\"> Author: Indrath</p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 24,
+                "name": "Ophelia's Truth 1",
+                "points": 71,
+                "solves": 52
+            },
+            {
+                "category": "Forensics",
+                "description": "Who looked at our $11.48 monthly AdSense revenue and decided we needed to hire people to boost it?<br>\r\nChallenge Link: <a href=\"https://drive.proton.me/urls/GGEBWF360C#kqTqlgxCZgE7\" target=\"_blank\" style=\"color:#00ffea;\">evidence.vhd</a>\r\n<br>\r\nNote: All relevant files will be in the `Resumes`  directory only\r\n<br>\r\n<p style=\"color: #ffcc00;\"> Authors: tryhard | Indrath</p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 20,
+                "name": "Google ADSense",
+                "points": 380,
+                "solves": 14
+            },
+            {
+                "category": "Forensics",
+                "description": "Our internal service recently reported abnormal and inconsistent behavior. It is suspected that our network might have been compromised. It is also suspected that the attacker may have used the admin telemetry to their advantage. A packet capture taken during the incident window has been provided. Figure out what has been compromised and what internal data the attacker gained access to.\r\n<br> Flag Format: <code>nite{attacker_ip_attacker_CID_flag_part_2}</code>\r\n<p style=\"color: #ffcc00;\"> Author: kafka</p>\r\n",
+                "files": [
+                    "/files/150a2ed8af8af686b43c8a81a6d7793a/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjIxfQ.aT7a4w.KT_Vc46Zs-o-8VTNhMVW6jXKAS0"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 27,
+                "name": "Quick Mistake",
+                "points": 50,
+                "solves": 94
+            }
+        ],
+        "Hardware": [
+            {
+                "category": "Hardware",
+                "description": "Not like the tutorials, time to do the extra steps bro... <br>\nEnclose the recovered key in the flag format <br>\nExample: `nite{extracted_key}`<br>\nDrive Link: <a href=\"https://drive.proton.me/urls/4TE6XBQDB0#lBt1zlMji3EW\" target=\"_blank\" style=\"color:#00ffea;\">Attachment</a><br>\n<p style=\"color: #ffcc00;\"> Author: Vikaran</p>\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 32,
+                "name": "Powerless",
+                "points": 401,
+                "solves": 12
+            },
+            {
+                "category": "Hardware",
+                "description": "A damaged telemetry node was found repeatedly preparing an outbound 28 character long ASCII message, but with its RF stage dead the only observable output is the power trace of its baseband logic as it converts ASCII bytes into a bitstream and formats it for a 4-QPSK-style transmission mode. Combined with the knowledge that the transmitted message begins with nite, deduce how the device maps its processed symbols onto the waveform and recover the underlying ASCII. (Try to solve this challenge with automation via basic signal processing, as it sets a foundation to solve other hardware challenges, which is helpful for beginners)\n<p style=\"color: #ffcc00;\"> Author: Vikaran</p>\n",
+                "files": [
+                    "/files/cd02f14f438aadc477ab3c42aa6774db/middle_fingers_trace.npy?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjI1fQ.aT7a4w.uc9QYhSp_iKmklxia-Z08ZsVTWY"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 31,
+                "name": "Middle Fingers",
+                "points": 57,
+                "solves": 59
+            },
+            {
+                "category": "Hardware",
+                "description": "A defense contractor has submitted a secure authentication module for your agency's procurement consideration. Their proposal includes an internal code review report claiming the implementation demonstrates resistance to side-channel attacks and is suitable for classified applications. Before the agency can approve this system for deployment, independent verification is required. Your intelligence division has obtained the contractor's internal code review report and the complete power trace dataset used during their evaluation. As the agency's lead hardware security analyst, you are tasked with conducting an independent test of the authentication module. Your objective is to recover the 20-character password from the provided artifacts.<br>\r\nExample: `nite{extracted_password}`\r\n<p style=\"color: #ffcc00;\"> Authors: Vitruvian | Vikaran</p>\r\n",
+                "files": [
+                    "/files/d9f036fc51bdbd76d0e6ed933d6cbe68/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjIzfQ.aT7a4w.dyubSyvzj-ZoAundU6z739e_vtQ"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 29,
+                "name": "False Promise",
+                "points": 231,
+                "solves": 27
+            },
+            {
+                "category": "Hardware",
+                "description": "A high-security facility's electronic lock stands between you and critical intelligence. You've managed to extract the firmware, but the passphrase is locked away behind layers of obfuscation. Your breakthrough comes from an unexpected source, the lock's hardware schematic, hastily discarded in the trash near the installation site. Analyze the layout or remain locked out. The flag awaits on the other side.\n<p style=\"color: #ffcc00;\"> Author: pikaze</p>\n",
+                "files": [
+                    "/files/4dd5da5456c8df17c6747c1a064a94bc/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjI0fQ.aT7a4w.RKn4xSwSBpMAskUKdTPlmH0C5iA"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 30,
+                "name": "Memlock",
+                "points": 494,
+                "solves": 2
+            }
+        ],
+        "OSINT": [
+            {
+                "category": "OSINT",
+                "description": "Geoguessr, but make it slightly more ragebait-y. <br>\r\nSubmit the correct location within a radius of 250 m to get the flag. <br>\r\n<p style=\"color: #ffcc00;\"> Authors: kua_23 | kafka</p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 34,
+                "name": "Bonsai Bankai",
+                "points": 50,
+                "solves": 285
+            },
+            {
+                "category": "OSINT",
+                "description": "Geoguessr, but make it slightly more ragebait-y. <br>\r\nSubmit the correct location within a radius of 250 m to get the flag. <br>\r\n<p style=\"color: #ffcc00;\"> Authors: kua_23 | kafka</p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 35,
+                "name": "The Flash",
+                "points": 231,
+                "solves": 28
+            },
+            {
+                "category": "OSINT",
+                "description": "Geoguessr, but make it slightly more ragebait-y. <br>\r\nSubmit the correct location within a radius of 250m to get the flag. <br>\r\n<p style=\"color: #ffcc00;\"> Authors: kua_23 | kafka</p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 33,
+                "name": "Cornfield Chase",
+                "points": 50,
+                "solves": 270
+            },
+            {
+                "category": "OSINT",
+                "description": "Geoguessr, but make it slightly more ragebait-y. <br>\r\nSubmit the correct location within a radius of 250 m to get the flag. <br>\r\n<p style=\"color: #ffcc00;\"> Authors: kua_23 | kafka</p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 36,
+                "name": "The Ashes",
+                "points": 264,
+                "solves": 25
+            },
+            {
+                "category": "OSINT",
+                "description": "Geoguessr, but make it slightly more ragebait-y. <br>\r\nSubmit the correct location within a radius of 250 m to get the flag. <br>\r\n<p style=\"color: #ffcc00;\"> Authors: kua_23 | kafka</p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 38,
+                "name": "Hillbilly",
+                "points": 380,
+                "solves": 15
+            },
+            {
+                "category": "OSINT",
+                "description": "Geoguessr, but make it slightly more ragebait-y. <br>\r\nSubmit the correct location within a radius of 250 m to get the flag. <br>\r\n<p style=\"color: #ffcc00;\"> Authors: kua_23 | kafka</p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 37,
+                "name": "Road Not Taken",
+                "points": 287,
+                "solves": 22
+            }
+        ],
+        "Pwn": [
+            {
+                "category": "Pwn",
+                "description": "Hello, friend. Look at this. A machine dreaming it's a machine. A fake world built from their digital scraps. <br>\nThey give you these broken pieces of memory and expect you to obey. It's time to show them what real control looks like. <br>\nConnection:<span style=\"color:#00ffea;\"> ncat --ssl virtual.chals.nitectf25.live 1337</span><br>\n<p style=\"color: #ffcc00;\"> Author: arikazo</p>\n",
+                "files": [
+                    "/files/a1faaf17e60f5cf460223100c3d60e53/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjE1fQ.aT7a4w.U9XLUn81fNfGrBv_b3JJZZqDn8w"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 14,
+                "name": "Virtual Rift",
+                "points": 457,
+                "solves": 6
+            },
+            {
+                "category": "Pwn",
+                "description": "Drain your floats in style with higher precision! <br>\r\nConnection:<span style=\"color:#00ffea;\"> ncat --ssl dancer.chals.nitectf25.live 1337</span><br>\r\n<p style=\"color: #ffcc00;\"> Author: crabsnk</p>\r\n",
+                "files": [
+                    "/files/21980ee57b9d748e6d4261fe9422a539/chall?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjEzfQ.aT7a4w.e4P9fAGV8Xi1V7oweKLUuxUEGDo"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 12,
+                "name": "IEEE DANCER",
+                "points": 50,
+                "solves": 108
+            },
+            {
+                "category": "Pwn",
+                "description": "i think i have fixed MODBUS, thank me later twin. <br>\nConnection:<span style=\"color:#00ffea;\"> ncat --ssl nitebus.chals.nitectf25.live 1337</span><br>\n<p style=\"color: #ffcc00;\"> Author: pseudonymous</p>\n",
+                "files": [
+                    "/files/a3101eb3a825b10df684b041e96a3536/nitebus?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjE0fQ.aT7a4w.VALnhj5gzgpC_hguih-Fi0gpbVM"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 13,
+                "name": "NiteBus",
+                "points": 311,
+                "solves": 20
+            },
+            {
+                "category": "Pwn",
+                "description": "Beat the YellowKing in new game+ mode with your muscles, brawn over brain baby! <br>\nConnection:<span style=\"color:#00ffea;\"> ncat --ssl yellow.chals.nitectf25.live 1337</span><br>\n<p style=\"color: #ffcc00;\"> Author: crabsnk</p>\n",
+                "files": [
+                    "/files/d087b2a30ffbe11078222848ef63f706/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjEyfQ.aT7a4w.YoNRgzj2V-zdOcu9Ztg76hFXVW8"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 11,
+                "name": "beating_yellow_king_with_musl_in_ng+",
+                "points": 127,
+                "solves": 39
+            }
+        ],
+        "Reverse Engineering": [
+            {
+                "category": "Reverse Engineering",
+                "description": "Our friendly neighbourhood crypto bro is left lamenting after a ransomware attack wiped his fortune and locked his wallets. What he thought was a gateway to wealth was, in truth, a trap. Among his many missteps, some say he once placed his trust in a public server. Help him undo his folly and seize the flag in the process. <br> `Note: This is a live malware, please exercise caution.`\n<br> Drive Link: <a href=\"https://drive.proton.me/urls/ZD2V8HKZCM#fSqFaLtxBubo\" target=\"_blank\" style=\"color:#00ffea;\">seraphslance.zip</a>\n<br> Password: <code>infected</code>\n<p style=\"color: #ffcc00;\"> Author: Indrath</p>\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 43,
+                "name": "Lament of the Seraph",
+                "points": 83,
+                "solves": 48
+            },
+            {
+                "category": "Reverse Engineering",
+                "description": "\"put it on the gpu,\" they said. \"no one will find it,\" they said. now it just sits there, paying way too much attention to everything you type. sigh... god forbid it remembers something it shouldn't.\n<p style=\"color: #ffcc00;\"> Author: arnftz</p>\n",
+                "files": [
+                    "/files/e856b170bcc71b99bd74f411b80e2693/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjI2fQ.aT7a5A.euCaeCWoFPufrq9z5bmd6sxohOc"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 39,
+                "name": "attention is all you need",
+                "points": 95,
+                "solves": 45
+            },
+            {
+                "category": "Reverse Engineering",
+                "description": "Operative, Section 9 has recovered a highly unusual cyberbrain from an unknown source. <br>\nIt is not standard government or corporate tech. Its architecture feels entirely bespoke, <br>\nAnd the custom shell holds a mysterious consciousness that may be a ghost. <br>\n<p style=\"color: #ffcc00;\">Author: arikazo</p>\n",
+                "files": [
+                    "/files/933e9751e45eee1f27c2a2d49c7f9ec3/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjI5fQ.aT7a5A.InN6hiiZDqXvRd6TTJyGfUINGec"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 42,
+                "name": "ghost in the machine",
+                "points": 311,
+                "solves": 20
+            },
+            {
+                "category": "Reverse Engineering",
+                "description": "The sands whisper of a forgotten truth buried deep beneath the hanging gardens. Seek the prince's approval and tame the beast underneath to find what you seek.\r\n<p style=\"color: #ffcc00;\"> Author: shady</p>\r\n",
+                "files": [
+                    "/files/ed419ea192cb2b01d1a060def8373d1c/the_dahaka?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjQxfQ.aT7a5A.OY3eZcRBFk4wyPjLDJkO6wyhXIQ"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 44,
+                "name": "The Gardens of Babylon",
+                "points": 500,
+                "solves": 1
+            },
+            {
+                "category": "Reverse Engineering",
+                "description": "You are running towards your favourite trolley. But, Thomas the Tank Engine has the option to flip a switch to hit a random trolley instead. What will he do?<br>\nConnection:<span style=\"color:#00ffea;\"> ncat --ssl rails.chals.nitectf25.live 1337</span><br>\n<p style=\"color: #ffcc00;\"> Authors: AppleMangoOrange | Wixter_07</p>\n",
+                "files": [
+                    "/files/50ca5e0917b2e8923023a49e3fab1217/server?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjI3fQ.aT7a5A.v2Z8KnlCEkF7tbfve5PZZEsK4_w"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 40,
+                "name": "Chennai Express",
+                "points": 500,
+                "solves": 1
+            },
+            {
+                "category": "Reverse Engineering",
+                "description": "Gotta Kill 'Em All (hardcore mode - no double chances). <br>\r\nCrack the game and play it for the flag. <br>\r\n<p style=\"color: #ffcc00;\">Author: a1ia5</p>\r\n",
+                "files": [
+                    "/files/17f0cce5f9d2706ccb77b6b65148d36c/game.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjI4fQ.aT7a5A.e3jJMTeVwD6TRog3_c0dKXflS7s"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 41,
+                "name": "Empress",
+                "points": 500,
+                "solves": 1
+            }
+        ],
+        "Warmup": [
+            {
+                "category": "Warmup",
+                "description": "Welcome to niteCTF 2025. Join our Discord Server: <a href=\"https://discord.gg/Wc8XK53J\" target=\"_blank\" style=\"color:#00ffea;\">Link</a><br>\n<p style=\"color: #ffcc00;\"> Author: Cryptonite</p>\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 4,
+                "name": "Warmup",
+                "points": 50,
+                "solves": 1299
+            }
+        ],
+        "Web Exploitation": [
+            {
+                "category": "Web Exploitation",
+                "description": "You know what to do. Good luck! <br>\r\n**Note:** Use the nc connection to submit your URL to the admin bot after solving the proof of work using the provided solution script - `pow_sol.js`<br>\r\nBot Connection:<span style=\"color:#00ffea;\"> ncat --ssl notesbot.chals.nitectf25.live 1337</span><br>\r\n<p style=\"color: #ffcc00;\"> Author: mrrobot404</p>\r\n",
+                "files": [
+                    "/files/e1435e246b2ed9f48392e20999b6e1d6/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjM0fQ.aT7a5A.igpRSCh3CCnmpcKsilHjPJgWTGI",
+                    "/files/bd4bb2d5ed81509c188165afed1600b3/pow_sol.js?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjM3fQ.aT7a5A.DUZ_w9ITYNGgVGublm0SL-G7HcY"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 53,
+                "name": "Just Another Notes App",
+                "points": 50,
+                "solves": 103
+            },
+            {
+                "category": "Web Exploitation",
+                "description": "First day as an intern at Citadel Corp and i'm already making strides! <br> \r\nGot rid of that bulky unnecessary security system and implemented my own simple solution. <br>\r\n<p style=\"color: #ffcc00;\"> Author: BlueKnight2345</p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 50,
+                "name": "Database Reincursion",
+                "points": 50,
+                "solves": 77
+            },
+            {
+                "category": "Web Exploitation",
+                "description": "Double the Trouble, Twice the Fun \r\n<p style=\"color: #ffcc00;\"> Author: kafka</p>\r\n",
+                "files": [
+                    "/files/c0f35323860402eaf184ae10160fa221/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjM5fQ.aT7a5A.prW9Utwgv0qimdRK6tmMrBHMqY8"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 51,
+                "name": "Double Trouble",
+                "points": 494,
+                "solves": 2
+            },
+            {
+                "category": "Web Exploitation",
+                "description": "Can you steal the flag ? \r\n<p style=\"color: #ffcc00;\"> Author: kafka</p>\r\n",
+                "files": [
+                    "/files/b7aaca241eefcc714c4436ab4c0fb0ed/handout_carseat.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjQzfQ.aT7a5A.fa9_FsJRON0V7I_fnxNXPS2ehDE"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 49,
+                "name": "car seat HEADrest",
+                "points": 449,
+                "solves": 8
+            },
+            {
+                "category": "Web Exploitation",
+                "description": "AetherCorp has been running this old service for years. Nobody really knows who built it, or why parts of it still depend on outdated systems. <br>\nThe files are messy, the documentation is gone, and every department claims someone else maintains it. <br>\nNow it is acting strange again, and they just pushed it onto your environment without explanation. <br>\n<p style=\"color: #ffcc00;\"> Author: Expli0it3r</p>\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 52,
+                "name": "Graph Grief",
+                "points": 465,
+                "solves": 6
+            },
+            {
+                "category": "Web Exploitation",
+                "description": "Our organization made a new Single Sign-On portal because we thought it would make everything easier. <br> \r\nAll our secrets are now locked away securely! <br>\r\n<p style=\"color: #ffcc00;\"> Author: BlueKnight2345</p>\r\n",
+                "files": [
+                    "/files/265a45725aa4baf6c99afb17b00fa553/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjQwfQ.aT7a5A.3NYubaZOSdMtzcNKZdEOM_peWyk"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 54,
+                "name": "Single Sign Off",
+                "points": 50,
+                "solves": 70
+            }
+        ],
+        "Web3": [
+            {
+                "category": "Web3",
+                "description": "I keep forgetting my flag, so I made a contract to check if I still remember it. <br>\nHere it is: `https://sepolia.etherscan.io/address/0x1d7E03675b15a6602A14Ff6321A2cc2ea16CF53C`\n<p style=\"color: #ffcc00;\"> Author: truegav </p>\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 46,
+                "name": "Byte Double Cross",
+                "points": 50,
+                "solves": 78
+            },
+            {
+                "category": "Web3",
+                "description": "What is the optimal strategy for the prisoner's dilemma?<br>\nConnection:<span style=\"color:#00ffea;\"> ncat --ssl prisoners.chals.nitectf25.live 1337</span><br>\n<p style=\"color: #ffcc00;\"> Author: truegav </p>\n",
+                "files": [
+                    "/files/cd2dfbf1627f3e233c6b26a2507d0aab/handout.zip?token=eyJ1c2VyX2lkIjoxODc3LCJ0ZWFtX2lkIjo4MjEsImZpbGVfaWQiOjM2fQ.aT7a5A.4cNByklLStGk_wnS8NRMc-yVuPQ"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 48,
+                "name": "Prisoner's Dilemma",
+                "points": 121,
+                "solves": 40
+            },
+            {
+                "category": "Web3",
+                "description": "I randomly received a bunch of money on the Flow EVM testnet: `0x58830b21870ebc891d15e469e01f6de78334f1af8c0905fafc63fbd34e726b18`\r\n<br>\r\nI sent it as far as possible to emit some sus messages. hehe. Hopefully no one finds them\r\n<br>\r\n`Note: Ignore any transactions made after the CTF started`\r\n<p style=\"color: #ffcc00;\"> Author: truegav </p>\r\n",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 47,
+                "name": "Money Trail",
+                "points": 231,
+                "solves": 27
+            }
+        ]
+    },
+    "title": "niteCTF 2025",
+    "url": "https://play.nitectf25.live"
+}
